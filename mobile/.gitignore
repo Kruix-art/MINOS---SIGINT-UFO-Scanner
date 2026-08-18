@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Expo and bundles
+.expo/
+.expo-shared/
+dist/
+dist-*/
+web-build/
+expo-env.d.ts
+
+# Native generated projects and build output
+/ios/
+/android/
+.kotlin/
+DerivedData/
+Pods/
+build/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.jks
+*.keystore
+GoogleService-Info.plist
+google-services.json
+
+# Logs, caches, and coverage
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.*
+coverage/
+.turbo/
+
+# Editor and operating system files
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.swiftpm/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+xcuserdata/
+*.moved-aside
+AGENTS.md
+CLAUDE.md
+
+# TypeScript
+*.tsbuildinfo

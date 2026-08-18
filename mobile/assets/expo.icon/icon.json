@@ -1,0 +1,31 @@
+{
+  "fill": {
+    "automatic-gradient": "extended-srgb:0.00392,0.04706,0.02745,1.00000"
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "minos-reticle.svg",
+          "name": "MINOS reticle",
+          "position": {
+            "scale": 0.82,
+            "translation-in-points": [0, 0]
+          }
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.32
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.18
+      }
+    }
+  ],
+  "supported-platforms": {
+    "circles": ["watchOS"],
+    "squares": "shared"
+  }
+}
